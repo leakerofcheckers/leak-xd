@@ -97,7 +97,7 @@ def print_banner(subtitle: str = ""):
     info = Text(justify="center")
     info.append("\n-  P O M E L O   S N I P E R  -", style=C_AURORA)
     info.append("  by ", style="dim white")
-    info.append("lgfz", style=C_NEBULA)
+    info.append("n.5d", style=C_NEBULA)
     info.append("  -\n", style=C_AURORA)
     if subtitle:
         info.append(f"\n· {subtitle} ·\n", style=C_PLASMA)
