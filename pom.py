@@ -1,5 +1,5 @@
 # ╔══════════════════════════════════════════════════════════════════╗
-# ║           STANDALONE POMELO CHECKER  —  by lgfz               ║
+# ║           STANDALONE POMELO CHECKER  —  by n.5d               ║
 # ║   No external project files needed. Just: pip install          ║
 # ║   rich curl_cffi                                               ║
 # ╚══════════════════════════════════════════════════════════════════╝
